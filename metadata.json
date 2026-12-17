@@ -1,0 +1,6 @@
+{
+  "name": "Lia-Baby SWB Release Hub",
+  "description": "Updated Lia-Baby v2.0 & NexFile Merged Sketchware Pro project release and download portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
